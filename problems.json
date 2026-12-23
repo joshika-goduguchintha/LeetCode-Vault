@@ -11,5 +11,24 @@
     ],
     "solvedAt": "2026-09-04T18:20:23.108Z",
     "folderName": "0001-two-sum"
+  },
+  {
+    "id": 347,
+    "title": "Top K Frequent Elements",
+    "slug": "top-k-frequent-elements",
+    "difficulty": "Medium",
+    "language": "java",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Divide and Conquer",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Bucket Sort",
+      "Counting",
+      "Quickselect"
+    ],
+    "solvedAt": "2026-12-23T11:13:36.094Z",
+    "folderName": "0347-top-k-frequent-elements"
   }
 ]

@@ -1,19 +1,26 @@
 {
-  "totalSolved": 1,
+  "totalSolved": 2,
   "easy": 1,
-  "medium": 0,
+  "medium": 1,
   "hard": 0,
   "currentStreak": 1,
   "longestStreak": 1,
   "languages": {
-    "java": 1
+    "java": 2
   },
   "topics": {
-    "Array": 1,
-    "Hash Table": 1
+    "Array": 2,
+    "Hash Table": 2,
+    "Divide and Conquer": 1,
+    "Sorting": 1,
+    "Heap (Priority Queue)": 1,
+    "Bucket Sort": 1,
+    "Counting": 1,
+    "Quickselect": 1
   },
+  "lastSolved": "2026-12-23T11:13:36.094Z",
   "monthlySolves": {
-    "2026-09": 1
-  },
-  "lastSolved": "2026-09-04T18:20:23.108Z"
+    "2026-09": 1,
+    "2026-12": 1
+  }
 }

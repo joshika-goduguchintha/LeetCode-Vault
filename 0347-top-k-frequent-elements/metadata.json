@@ -1,0 +1,27 @@
+{
+  "description": "Given an integer array `nums` and an integer `k`, return *the* `k` *most frequent elements*. You may return the answer in **any order**.\n\nExample 1:\n\n**Input:** nums = [1,1,1,2,2,3], k = 2\n\n**Output:** [1,2]\n\nExample 2:\n\n**Input:** nums = [1], k = 1\n\n**Output:** [1]\n\nExample 3:\n\n**Input:** nums = [1,2,1,2,1,2,3,1,3,2], k = 2\n\n**Output:** [1,2]\n\n**Constraints:**\n\n- `1 <= nums.length <= 10^5`\n\n- `-10^4 <= nums[i] <= 10^4`\n\n- `k` is in the range `[1, the number of unique elements in the array]`.\n\n- It is **guaranteed** that the answer is **unique**.\n\n**Follow up:** Your algorithm's time complexity must be better than `O(n log n)`, where n is the array's size.",
+  "difficulty": "Medium",
+  "language": "java",
+  "leetCodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/submissions/2223253736/",
+  "memory": "46.8 MB",
+  "problemId": 347,
+  "runtime": "11 ms",
+  "slug": "top-k-frequent-elements",
+  "sourceCode": "import java.util.*;\n\nclass Solution {\n    public int[] topKFrequent(int[] nums, int k) {\n\n        // Step 1: Count frequency of each number\n        HashMap<Integer, Integer> map = new HashMap<>();\n\n        for (int num : nums) {\n            map.put(num, map.getOrDefault(num, 0) + 1);\n        }\n\n        // Step 2: Create buckets based on frequency\n        List<Integer>[] bucket = new List[nums.length + 1];\n\n        for (int num : map.keySet()) {\n            int freq = map.get(num);\n\n            if (bucket[freq] == null) {\n                bucket[freq] = new ArrayList<>();\n            }\n\n            bucket[freq].add(num);\n        }\n\n        // Step 3: Collect k most frequent elements\n        int[] result = new int[k];\n        int index = 0;\n\n        for (int i = bucket.length - 1; i >= 0; i--) {\n\n            if (bucket[i] != null) {\n                for (int num : bucket[i]) {\n                    result[index++] = num;\n\n                    if (index == k) {\n                        return result;\n                    }\n                }\n            }\n        }\n\n        return result;\n    }\n}",
+  "submittedAt": "2026-12-23T11:13:36.094Z",
+  "testCases": "Case 1:\nStatus: Passed\nInput:\nnums = [1,1,1,2,2,3]\nk = 2\nOutput = [1,2]\nExpected = [1,2]\n\nCase 2:\nStatus: Passed\nInput:\nnums = [1]\nk = 1\nOutput = [1]\nExpected = [1]\n\nCase 3:\nStatus: Passed\nInput:\nnums = [1,2,1,2,1,2,3,1,3,2]\nk = 2\nOutput = [1,2]\nExpected = [1,2]",
+  "title": "Top K Frequent Elements",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+  ],
+  "submissionDate": "2026-12-23T11:13:36.094Z",
+  "folderName": "0347-top-k-frequent-elements",
+  "githubUrl": "https://github.com/joshika-goduguchintha/LeetCode-Vault/blob/main/0347-top-k-frequent-elements/solution.java"
+}
